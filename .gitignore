@@ -1,0 +1,6 @@
+contents.aux
+resume.*
+!resume.tex
+.venv
+autogen
+__pycache__
