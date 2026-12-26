@@ -43,7 +43,8 @@ def load_cv_data(cv_data_path):
 def build_sections(cv_data):
     print("Creating TeX sections from CV data...")
     autogen_dir = Path(__file__).resolve().parent / "autogen"
-
+    autogen_dir.mkdir()
+        
     education = cv_data.find_section("education")
     education_tex = ""
     for school in education["schools"]:
